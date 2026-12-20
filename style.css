@@ -14,11 +14,14 @@
     box-sizing: border-box;
 }
 
+a {
+    margin-inline: 2rem;
+}
+
 p,
 h1,
 h2,
 h3,
-a,
 label {
     margin-inline: 0.75rem;
 }
